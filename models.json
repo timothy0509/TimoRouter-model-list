@@ -1,12 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T17:15:33.917606+00:00",
+    "generated_at": "2026-12-02T14:53:23.253775+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
-    "count": 58
+    "count": 59
   },
   "models": [
+    {
+      "id": "beam-contributor",
+      "display_name": "Beam Contributor",
+      "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
+      "family": "beam",
+      "context_window": 1048576,
+      "output_tokens": 131072,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "reasoning_default": "high",
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "reasoning_toggle": false,
+      "tool_call": true,
+      "attachment": false,
+      "temperature": true,
+      "structured_output": true,
+      "models_dev_provider": "opencode-go"
+    },
     {
       "id": "beam-free",
       "display_name": "Beam Free",
@@ -323,7 +351,7 @@
       "display_name": "GLM-5.1",
       "description": "Strong GLM coding model for agentic engineering, terminals, and repository generation",
       "family": "glm",
-      "context_window": 200000,
+      "context_window": 202752,
       "output_tokens": 131072,
       "input_modalities": [
         "text"
