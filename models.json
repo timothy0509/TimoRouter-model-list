@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T17:00:34.266679+00:00",
+    "generated_at": "2026-12-06T09:52:05.058251+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
-    "count": 61
+    "count": 62
   },
   "models": [
     {
@@ -1159,7 +1159,7 @@
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
       "family": "minimax-m-flash",
       "context_window": 1000000,
-      "output_tokens": 512000,
+      "output_tokens": 524288,
       "input_modalities": [
         "text",
         "image",
@@ -1189,7 +1189,7 @@
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
       "family": "minimax-m-flash-free",
       "context_window": 1000000,
-      "output_tokens": 512000,
+      "output_tokens": 524288,
       "input_modalities": [
         "text",
         "image",
@@ -1620,6 +1620,34 @@
       "tool_call": true,
       "attachment": true,
       "temperature": true,
+      "structured_output": true,
+      "models_dev_provider": "opencode-go"
+    },
+    {
+      "id": "subq-savant-1.4-free",
+      "display_name": "SubQ Savant 1.4 Free",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "context_window": 4194304,
+      "output_tokens": 4194304,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "reasoning_default": "high",
+      "reasoning_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_toggle": false,
+      "tool_call": true,
+      "attachment": true,
+      "temperature": false,
       "structured_output": true,
       "models_dev_provider": "opencode-go"
     }
