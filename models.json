@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T06:25:01.697338+00:00",
+    "generated_at": "2026-12-11T05:16:05.701517+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
-    "count": 62
+    "count": 63
   },
   "models": [
     {
@@ -1243,6 +1243,38 @@
       "models_dev_provider": "opencode-go"
     },
     {
+      "id": "muse-ember-1.1-free",
+      "display_name": "Muse Ember 1.1 Free",
+      "description": "Muse Ember 1.1 is Meta's efficient reasoning model for agent work, free for a limited time",
+      "family": "muse-ember-free",
+      "context_window": 1048576,
+      "output_tokens": 270000,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "reasoning_default": "high",
+      "reasoning_levels": [
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "reasoning_toggle": false,
+      "tool_call": true,
+      "attachment": true,
+      "temperature": true,
+      "structured_output": true,
+      "models_dev_provider": "opencode-go"
+    },
+    {
       "id": "muse-spark-1.2-contributor",
       "display_name": "Muse Spark 1.2 Contributor",
       "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows.",
@@ -1546,7 +1578,7 @@
     {
       "id": "step-5",
       "display_name": "Step 5",
-      "description": "StepFun's flagship model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
       "family": "step",
       "context_window": 1000000,
       "output_tokens": 65536,
@@ -1559,12 +1591,18 @@
         "text"
       ],
       "reasoning_default": null,
-      "reasoning_levels": [],
+      "reasoning_levels": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
       "reasoning_toggle": false,
       "tool_call": true,
       "attachment": true,
-      "temperature": null,
-      "structured_output": null,
+      "temperature": true,
+      "structured_output": true,
       "models_dev_provider": "opencode-go"
     },
     {
