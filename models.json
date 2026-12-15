@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T05:16:05.701517+00:00",
+    "generated_at": "2026-12-15T07:18:40.170233+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
@@ -261,8 +261,8 @@
     },
     {
       "id": "deepseek-v4.1-flash",
-      "display_name": "DeepSeek V4.1 Flash 1017",
-      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "display_name": "DeepSeek V4.1 Flash 1214",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
       "family": "deepseek-flash",
       "context_window": 1000000,
       "output_tokens": 384000,
@@ -1222,7 +1222,8 @@
       "output_tokens": 262144,
       "input_modalities": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output_modalities": [
         "text"
