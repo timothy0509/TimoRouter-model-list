@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T15:03:16.334562+00:00",
+    "generated_at": "2026-12-16T22:53:07.687242+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
@@ -290,7 +290,7 @@
       "id": "deepseek-v4.1-flash-fast",
       "display_name": "DeepSeek V4.1 Flash 1214 Fast",
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
-      "family": "deepseek-flash",
+      "family": "deepseek-flash-fast",
       "context_window": 1000000,
       "output_tokens": 384000,
       "input_modalities": [
