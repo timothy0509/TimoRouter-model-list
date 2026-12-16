@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T07:18:40.170233+00:00",
+    "generated_at": "2026-12-16T03:27:15.069040+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
-    "count": 63
+    "count": 64
   },
   "models": [
     {
@@ -280,6 +280,33 @@
         "max"
       ],
       "reasoning_toggle": false,
+      "tool_call": true,
+      "attachment": true,
+      "temperature": true,
+      "structured_output": true,
+      "models_dev_provider": "opencode-go"
+    },
+    {
+      "id": "deepseek-v4.1-flash-fast",
+      "display_name": "DeepSeek V4.1 Flash 1214 Fast",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "context_window": 1000000,
+      "output_tokens": 384000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "reasoning_default": "high",
+      "reasoning_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_toggle": true,
       "tool_call": true,
       "attachment": true,
       "temperature": true,
