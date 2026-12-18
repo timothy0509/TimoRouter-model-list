@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T20:56:34.714129+00:00",
+    "generated_at": "2026-12-18T00:15:19.094717+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
@@ -805,7 +805,7 @@
       "display_name": "Iceman Contributor Free",
       "description": "Stealth model, free for a limited time",
       "family": null,
-      "context_window": 262144,
+      "context_window": 1048576,
       "output_tokens": 131072,
       "input_modalities": [
         "text"
