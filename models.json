@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T02:14:06.770003+00:00",
+    "generated_at": "2026-12-24T17:00:07.507300+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
@@ -751,7 +751,7 @@
     },
     {
       "id": "hy4-flash",
-      "display_name": "Hy4 flash",
+      "display_name": "Hy4.1 flash",
       "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
       "family": "hy-flash",
       "context_window": 1048576,
@@ -777,7 +777,7 @@
     },
     {
       "id": "hy4-flash-free",
-      "display_name": "Hy4 flash Free",
+      "display_name": "Hy4.1 flash Free",
       "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
       "family": "hy-flash-free",
       "context_window": 1048576,
