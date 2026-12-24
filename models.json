@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T21:48:38.758540+00:00",
+    "generated_at": "2026-12-24T02:14:06.770003+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
-    "count": 68
+    "count": 70
   },
   "models": [
     {
@@ -1804,8 +1804,64 @@
       "models_dev_provider": "opencode-go"
     },
     {
+      "id": "subq-savant-1.4",
+      "display_name": "SubQ Savant 1.4",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "context_window": 4194304,
+      "output_tokens": 4194304,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "reasoning_default": "high",
+      "reasoning_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_toggle": false,
+      "tool_call": true,
+      "attachment": true,
+      "temperature": false,
+      "structured_output": true,
+      "models_dev_provider": "opencode-go"
+    },
+    {
       "id": "subq-savant-1.4-free",
       "display_name": "SubQ Savant 1.4 Free",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "context_window": 4194304,
+      "output_tokens": 4194304,
+      "input_modalities": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "reasoning_default": "high",
+      "reasoning_levels": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_toggle": false,
+      "tool_call": true,
+      "attachment": true,
+      "temperature": false,
+      "structured_output": true,
+      "models_dev_provider": "opencode-go"
+    },
+    {
+      "id": "subq-savant-1.5",
+      "display_name": "SubQ Savant 1.5",
       "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
       "family": "subq-savant",
       "context_window": 4194304,
