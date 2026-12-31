@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T15:58:09.177328+00:00",
+    "generated_at": "2026-12-31T21:45:52.779351+00:00",
     "source": "https://timopc.tailc18075.ts.net:8317/v1/models",
     "models_dev": "https://models.dev/api.json",
     "models_dev_provider": "opencode-go",
@@ -541,9 +541,9 @@
       "output_modalities": [
         "text"
       ],
-      "reasoning_default": null,
+      "reasoning_default": "none",
       "reasoning_levels": [],
-      "reasoning_toggle": false,
+      "reasoning_toggle": true,
       "tool_call": true,
       "attachment": true,
       "temperature": true,
